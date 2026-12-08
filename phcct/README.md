@@ -2,6 +2,8 @@
 
 (C) 2007 Steffen Wendzel (code transferred to github in recent years but remains unchanged)
 
+[Documentation (PDF)](https://doi.org/10.5281/zenodo.24985869)
+
 This is a simple and first implementation of a *protocol switching covert channel* (PHCC). A PHCC is a covert channel that switches the utilized network protocol from time to time, e.g. on a randomized basis. I introduced the term PHCC while working on my diploma thesis at Kempten University of Applied Sciences, Germany, in 2007-2008). The goal of using such a covert channel is that if one of the utilized channels gets blocked, the others still remain. Moreover, if one channel is discovered and analyzed, the others might still remain undetected (see paper below). A PHCC applies different network protocols simultaneously for this purpose.
 
 We later renamed PHCC to *multiprotocol* covert channels and refined the conceptual description in 2011.

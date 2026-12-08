@@ -4,7 +4,7 @@
 
 ### Quick Start
 
-Essentially, one needs to (adjust and) execute the `setup.sh` script and then run one of the limitation scripts:
+A documentation is available [here (PDF)](https://doi.org/10.5281/zenodo.24985869). Essentially, one needs to (adjust and) execute the `setup.sh` script and then run one of the limitation scripts:
 
 - `limit_cc.pl` – limitation of protocol switching covert channels (=protocol channels), i.e. covert channels that transfer secret information solely through the utilized protocol of succeeding network packets.
 - `limit_cc_randomized.pl` – same as `limit_cc.pl` but uses a randomized delay for better efficiency.
