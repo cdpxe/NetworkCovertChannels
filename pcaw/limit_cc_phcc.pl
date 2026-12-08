@@ -88,8 +88,8 @@ sub process {
 		
 		if ($c==9) {
 #			print "IP protocol: 0x$hexbyte ";
-			# This time (for PHCCT), we need to determine, that we deal with TCP
-			# since all protocols utilized by PHCCT are TCP protocols. Afterwards,
+			# This time (for PHCCT), we need to consider that we deal with TCP
+			# since all protocols utilized by PHCCT are TCP-based. Afterwards,
 			# we can identify them using the TCP dest. port information.
 			if ($hexbyte==6) {
 				#print "TCP found.\n";
